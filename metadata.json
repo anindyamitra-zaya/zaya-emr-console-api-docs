@@ -1,0 +1,6 @@
+{
+  "name": "Zaya EMR Console API Docs",
+  "description": "OpenAPI 3.1 API reference documentation and interactive Try It explorer for all 147 Zaya EMR Console API operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
